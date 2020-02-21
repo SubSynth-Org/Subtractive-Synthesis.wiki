@@ -1,0 +1,1 @@
+![](https://raw.githubusercontent.com/SubSynth-Org/Subtractive-Synthesis/master/Synth-WireFrame.png)
