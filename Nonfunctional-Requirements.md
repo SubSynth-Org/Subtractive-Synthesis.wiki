@@ -6,7 +6,8 @@ NFR:
 
 **_Efficiency_**
 - CPU Handling
--Memory Handling
+- Memory Handling
+- Scalability
 
 **_Security_**
 - Authentication System (Serial #)
