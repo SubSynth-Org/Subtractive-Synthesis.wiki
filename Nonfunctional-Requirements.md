@@ -11,4 +11,4 @@ NFR:
 
 **_Security_**
 - Authentication System (Serial #)
-- Warning Messages
+- Warning Messages (Epilepsy, Eye strain...)
