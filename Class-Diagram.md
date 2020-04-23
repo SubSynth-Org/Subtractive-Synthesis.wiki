@@ -1,1 +1,1 @@
-blank
+![](https://raw.githubusercontent.com/SubSynth-Org/Subtractive-Synthesis/master/SubSynth%20Class%20Diagram.png)
