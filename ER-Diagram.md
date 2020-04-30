@@ -1,1 +1,1 @@
-![](https://raw.githubusercontent.com/SubSynth-Org/Subtractive-Synthesis/master/SubSynth%20ER%20Diagram.png)
+![](https://raw.githubusercontent.com/SubSynth-Org/Subtractive-Synthesis/master/ER%20Diagram.png)
